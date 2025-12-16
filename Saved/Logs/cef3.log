@@ -1,0 +1,7 @@
+[17796:17580:1215/215240.665:WARNING:chrome_main_delegate.cc(745)] This is Chrome version 128.0.6613.138 (not a warning)
+[17796:22124:1215/215240.746:ERROR:google_update_settings.cc(265)] Failed opening key Software\Chromium to set usagestats; result: 5
+[17796:17580:1215/215240.774:WARNING:account_consistency_mode_manager.cc(77)] Desktop Identity Consistency cannot be enabled as no OAuth client ID and client secret have been configured.
+[17796:17580:1215/215246.333:WARNING:external_registry_loader_win.cc(232)] Error observing HKLM: 5
+[17796:34572:1215/215253.262:ERROR:cast_crl.cc(443)] CRL - Verification failed.
+[17796:34572:1215/215258.376:ERROR:cast_crl.cc(443)] CRL - Verification failed.
+[17796:17580:1215/231349.042:WARNING:pref_notifier_impl.cc(41)] Pref observer for media_router.cast_allow_all_ips found at shutdown.
